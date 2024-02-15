@@ -2,6 +2,7 @@
 
 # By: Lily Schlaug
 # Summary 
+The purpose of this lab is to learn how to use Op Amps in circuits. Once this is achieved, there are a variety of applications where Op Amps can be used. Op Amps are commonly used to amplify signals in circuits to create performance indicators on devices. 
 
 # Materials
 1 x Bread Board   
@@ -11,6 +12,10 @@ Capacitors: 1nF and 100 nF
 1 x 1 kΩ trimmer potentiometer   
 
 # Assembly Procedures
+**Note**    
+For assembly of circuits below, the following diagram shows the corresponding function of the Op Amp pins.    
+![image](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/087eb071-ba72-47da-8c85-737270f6a5c3)
+
 **Part 1 - Limits of Op Amps**
 
 **Part 2 - Op Amps and frequency response**
