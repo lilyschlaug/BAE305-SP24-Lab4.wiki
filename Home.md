@@ -14,9 +14,16 @@ Capacitors: 1nF and 100 nF
 # Assembly Procedures
 **Note**    
 For assembly of circuits below, the following diagram shows the corresponding function of the Op Amp pins.    
-![image](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/087eb071-ba72-47da-8c85-737270f6a5c3)
+![image](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/087eb071-ba72-47da-8c85-737270f6a5c3)   
 
-**Part 1 - Limits of Op Amps**
+The following lab requires using two power supplies. This is because op amps require positive and negative power to operate correctly. 
+
+**Part 1 - Limits of Op Amps**   
+Utility Gain Op-Amp -   
+Step 1: connect non-inverting output to ground, pin 4 to -15 V, and pin 7 to +15 V. 
+Step 2: connect inverting output to two 68k resistors. One connecting to pin 6 of Op Amp. The other to a potentiometer that connects to +15 V and -15 V.  
+![IMG_8651](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/9bc7d027-7265-4940-9585-d083e0f495c3)
+
 
 **Part 2 - Op Amps and frequency response**
 
@@ -27,8 +34,17 @@ For assembly of circuits below, the following diagram shows the corresponding fu
 1 x Global Specialties 2001A Function Generator   
 
 # Test Procedures
+**Part 1 - Limits of Op Amps**   
+Utility Gain Op-Amp - 
+Step 1: place Vout in pin 6 of Op Amp and Vin before the potentiometer.   
+Step 2: adjust the potentiometer to change the input voltage. Record for at least 9 Vi values as you swing the output from negative to positive saturation points. 
 
 # Test Results
+**Part 1 - Limits of Op Amps**   
+Utility Gain Op-Amp - 
+Measured Values :     
+Resistors : 67.4 kOhm   
+Potentiometer : 9.92 kOhm   
 
 # Discussion
 **Part 1-Limits of Op Amps**   
