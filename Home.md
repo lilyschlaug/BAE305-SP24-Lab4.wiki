@@ -19,10 +19,16 @@ For assembly of circuits below, the following diagram shows the corresponding fu
 The following lab requires using two power supplies. This is because op amps require positive and negative power to operate correctly. 
 
 **Part 1 - Limits of Op Amps**   
-Utility Gain Op-Amp -   
+Utility Gain Op-Amp -       
 Step 1: connect non-inverting output to ground, pin 4 to -15 V, and pin 7 to +15 V. 
 Step 2: connect inverting output to two 68k resistors. One connecting to pin 6 of Op Amp. The other to a potentiometer that connects to +15 V and -15 V.  
 ![IMG_8651](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/9bc7d027-7265-4940-9585-d083e0f495c3)
+
+Moderate Gain Op Amp -     
+Step 1: connect non inverting output to ground, pin 4 to -15 V and pin 7 to +15 V.    
+Step 2: from inverting output, place 330 kOhm resistor to pin 6. From inverting output, place 8.2kOhm resistor to Vin.     
+![IMG_8654](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/e6f93214-9765-4a0c-8fa1-d95890611829)
+
 
 
 **Part 2 - Op Amps and frequency response**
@@ -35,19 +41,27 @@ Step 2: connect inverting output to two 68k resistors. One connecting to pin 6 o
 
 # Test Procedures
 **Part 1 - Limits of Op Amps**   
-Utility Gain Op-Amp - 
+Utility Gain Op-Amp -      
 Step 1: place Vout in pin 6 of Op Amp and Vin before the potentiometer.   
-Step 2: adjust the potentiometer to change the input voltage. Record for at least 9 Vi values as you swing the output from negative to positive saturation points. 
+Step 2: adjust the potentiometer to change the input voltage. Record for at least 9 Vi values as you swing the output from negative to positive saturation points.     
+
+Moderate Gain Op Amp -    
+Step 1: connect function generator to Vin     
+Step 2: use oscilloscope to plot Vin in channel 1 and Vout in channel 2.    
 
 # Test Results
 **Part 1 - Limits of Op Amps**   
-Utility Gain Op-Amp - 
+Utility Gain Op-Amp -      
 Measured Values :     
 Resistors : 67.4 kOhm   
 Potentiometer : 9.92 kOhm   
 Figure 1: Vo vs Vin data, adjusting potentiometer   
 ![image](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/7342349e-17ce-4468-b55a-6c6be3679094)
 
+Moderate Gain Op Amp -    
+Theoretical gain -Rt/Ri = -40.    
+Channel 1 : 106mV, pk-pk 100mV    
+Channel 2 : 4V pk-pk gain = Vinput/voltageoutput, 4/100mv
 
 # Discussion
 **Part 1-Limits of Op Amps**   
