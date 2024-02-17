@@ -41,6 +41,11 @@ Step 1: connect inverting output to Vout
 Step 2: connect non-inverting output to 68kOhm resistor & then Vin    
 ![IMG_8664](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/cbfec10e-c7b1-468f-881c-2f2cb268a221)
 
+Integrating Op Amp - 
+Step 1: connect capacitor and 220kOhm resistor in parallel with inverting output and Vout.   
+Step 2: connect vin and 22kOhm resistor in series with inverting output.    
+Step 3: connect non-inverting output to ground.    
+
 
 # Test Equipment
 2 x Global Specialties 1403 DC Power Supply   
@@ -65,8 +70,10 @@ Step 2: use oscilloscope to plot Vin in channel 1 and Vout in channel 2 (same st
 **Part 2 - Op Amps and frequency response**
 Voltage Follower -    
 Step 1: Collect Vout vs. Vin data by connecting the function generator to Vin and the oscilloscope to Vin and Vout.   
-Step 2: Estimate the gain for this circuit. Increase the frequency to find out and record what the frequency limit is for the 741 op amp
+Step 2: Estimate the gain for this circuit. Increase the frequency to find out and record what the frequency limit is for the 741 op amp. 
 
+Integrating Op Amp - 
+Step 1: Connect the function generator to observe and sketch the input and output waveforms for 10 kHz, 2Vp-p, sine, square and triangle waves.
 
 # Test Results
 **Part 1 - Limits of Op Amps**   
@@ -100,7 +107,21 @@ Measured Resistor = 63.1kohms
 Image 2 - input and output voltage are the same   
 ![IMG_8665](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/3ac0cddf-cbfa-4ab5-b062-a8334769e103)
 Estimated gain = 1   
-Frequency Limit = 80.9kHz, circuit will not be  able to match    
+Frequency Limit = 80.9kHz, circuit will not be  able to match.      
+
+Integrating Op Amp -    
+Measured Values: 21.5 kohms, 218.5kohms, 1.36nF.    
+10 kHz:    
+![IMG_8666](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/a6a46c6e-de2a-444c-a3d5-2edbf16e2a28)
+
+2V peak to peak:    
+![IMG_8668](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/8292a218-fd26-431f-ada6-0adb6ef3ebf9)
+
+sine: 
+
+square and triangle waves: 
+![IMG_8669](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/02eb267c-d2d8-49ce-95ed-0c8bbb98a8a5)
+
 
 # Discussion
 **Part 1-Limits of Op Amps**   
