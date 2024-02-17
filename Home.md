@@ -45,6 +45,9 @@ Utility Gain Op-Amp -
 Measured Values :     
 Resistors : 67.4 kOhm   
 Potentiometer : 9.92 kOhm   
+Figure 1: Vo vs Vin data, adjusting potentiometer   
+![image](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/7342349e-17ce-4468-b55a-6c6be3679094)
+
 
 # Discussion
 **Part 1-Limits of Op Amps**   
