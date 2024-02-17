@@ -36,6 +36,10 @@ Step 2: Rt is 1.5 MOhms and R1 is 1kOhm.
 
 
 **Part 2 - Op Amps and frequency response**
+Voltage Follower -    
+Step 1: connect inverting output to Vout   
+Step 2: connect non-inverting output to 68kOhm resistor & then Vin    
+![IMG_8664](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/cbfec10e-c7b1-468f-881c-2f2cb268a221)
 
 
 # Test Equipment
@@ -57,6 +61,12 @@ Step 2: use oscilloscope to plot Vin in channel 1 and Vout in channel 2.
 High Gain Inverting Op Amp -    
 Step 1: connect function generator to Vin     
 Step 2: use oscilloscope to plot Vin in channel 1 and Vout in channel 2 (same steps as previous op amp).    
+
+**Part 2 - Op Amps and frequency response**
+Voltage Follower -    
+Step 1: Collect Vout vs. Vin data by connecting the function generator to Vin and the oscilloscope to Vin and Vout.   
+Step 2: Estimate the gain for this circuit. Increase the frequency to find out and record what the frequency limit is for the 741 op amp
+
 
 # Test Results
 **Part 1 - Limits of Op Amps**   
@@ -84,6 +94,13 @@ Actual Gain = 23/17.8=1352 gain
 Amplitude of signal is comparable to noise, at least 5mV.    
 ![IMG_8661](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/ad8e8002-149f-43c5-89d0-797fb7124347)
 
+**Part 2 - Op Amps and frequency response**
+Voltage Follower -    
+Measured Resistor = 63.1kohms    
+Image 2 - input and output voltage are the same   
+![IMG_8665](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/3ac0cddf-cbfa-4ab5-b062-a8334769e103)
+Estimated gain = 1   
+Frequency Limit = 80.9kHz, circuit will not be  able to match    
 
 # Discussion
 **Part 1-Limits of Op Amps**   
