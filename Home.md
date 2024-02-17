@@ -32,8 +32,11 @@ Step 2: from inverting output, place 330 kOhm resistor to pin 6. From inverting 
 High Gain Inverting Op Amp    
 Step 1: previous circuit stays the same except for changing resistor values
 Step 2: Rt is 1.5 MOhms and R1 is 1kOhm. 
+![IMG_8659](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/1d665b49-fc2d-4969-a31a-8cdbc9a2d02b)
+
 
 **Part 2 - Op Amps and frequency response**
+
 
 # Test Equipment
 2 x Global Specialties 1403 DC Power Supply   
@@ -79,14 +82,19 @@ Channel 1 = 17.8 mV
 Channel 2 = 23 V    
 Actual Gain = 23/17.8=1352 gain    
 Amplitude of signal is comparable to noise, at least 5mV.    
-
+![IMG_8661](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/ad8e8002-149f-43c5-89d0-797fb7124347)
 
 
 # Discussion
 **Part 1-Limits of Op Amps**   
-f. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain. Measure resistors : 1.484mohms, 0.986kohms   
-g. Comment on the limits of op amp circuits with respect to maximum output voltage. 14.6 V & -12.6V, circuits are no symmetrical   
-h. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?   
+f. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.    
+- The utility gain op amp had the most similar performance compared to the theoretical calculations. As the graph created shows, points are very close to the expected range of values. The moderate gain was not as close to its theoretical performance, and the high gain was the farthest away from the expected gain values.    
+
+g. Comment on the limits of op amp circuits with respect to maximum output voltage.    
+At around 14.6 V & -12.6V, the circuits are no longer symmetrical. This means that maximum output voltage is going to reach a limit for which it is functioning as we would theoretically expect.    
+
+h. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?    
+This is not always true. At the endpoints of the data, the positive and negative voltage are less likely to equal one another. As the values move to the center range of the data, the performance begins to equal one another. 
 
 **Part 2-Op Amps and frequency response**   
 d. Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain. 
