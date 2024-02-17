@@ -41,10 +41,14 @@ Step 1: connect inverting output to Vout
 Step 2: connect non-inverting output to 68kOhm resistor & then Vin    
 ![IMG_8664](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/cbfec10e-c7b1-468f-881c-2f2cb268a221)
 
-Integrating Op Amp - 
+Integrating Op Amp -    
 Step 1: connect capacitor and 220kOhm resistor in parallel with inverting output and Vout.   
 Step 2: connect vin and 22kOhm resistor in series with inverting output.    
 Step 3: connect non-inverting output to ground.    
+
+Differentiating Op Amp -     
+Step 1: connect 4.7kOhm resistor in parallel with inverting output and Vout.   
+Step 2: connect 100nF in series with Vin and inverting output.    
 
 
 # Test Equipment
@@ -73,7 +77,12 @@ Step 1: Collect Vout vs. Vin data by connecting the function generator to Vin an
 Step 2: Estimate the gain for this circuit. Increase the frequency to find out and record what the frequency limit is for the 741 op amp. 
 
 Integrating Op Amp -    
-Step 1: Connect the function generator to observe and sketch the input and output waveforms for 10 kHz, 2Vp-p, sine, square and triangle waves.
+Step 1: Connect the function generator to observe and sketch the input and output waveforms for 10 kHz, 2Vp-p, sine, square and triangle waves.   
+Step 2: Change the voltage and frequency and note any differences.    
+
+Differentiating Op Amp -    
+Step 1: Connect the function generator to observe and sketch the input and output waveforms for 10 kHz, 2Vp-p, sine, square and triangle waves.   
+Step 2: Change the voltage and frequency and note any differences.
 
 # Test Results
 **Part 1 - Limits of Op Amps**   
@@ -111,6 +120,8 @@ Frequency Limit = 80.9kHz, circuit will not be  able to match.
 
 Integrating Op Amp -       
 Measured Values: 21.5 kohms, 218.5kohms, 1.36nF.    
+As the frequency changes the amplitude changes & the circuit’s ability to integrate the signal properly changes.    
+
 10 kHz:    
 ![IMG_8666](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/a6a46c6e-de2a-444c-a3d5-2edbf16e2a28)
 
@@ -123,20 +134,20 @@ sine:
 square and triangle waves: 
 ![IMG_8669](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/02eb267c-d2d8-49ce-95ed-0c8bbb98a8a5)
 
-
 # Discussion
 **Part 1-Limits of Op Amps**   
 f. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.    
 - The utility gain op amp had the most similar performance compared to the theoretical calculations. As the graph created shows, points are very close to the expected range of values. The moderate gain was not as close to its theoretical performance, and the high gain was the farthest away from the expected gain values.    
 
-g. Comment on the limits of op amp circuits with respect to maximum output voltage.    
-At around 14.6 V & -12.6V, the circuits are no longer symmetrical. This means that maximum output voltage is going to reach a limit for which it is functioning as we would theoretically expect.    
+g. Comment on the limits of op amp circuits with respect to maximum output voltage.       
+- At around 14.6 V & -12.6V, the circuits are no longer symmetrical. This means that maximum output voltage is going to reach a limit for which it is functioning as we would theoretically expect.    
 
-h. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?    
-This is not always true. At the endpoints of the data, the positive and negative voltage are less likely to equal one another. As the values move to the center range of the data, the performance begins to equal one another. 
+h. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?     
+- This is not always true. At the endpoints of the data, the positive and negative voltage are less likely to equal one another. As the values move to the center range of the data, the performance begins to equal one another. 
 
 **Part 2-Op Amps and frequency response**   
 d. Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain. 
-
+- These circuits did perform the mathematical operations expected. For the integrating op amp, we could see on the oscilloscope how the waves being produced on the channels was the integral of the type of wave. Similarly, on the differentiating op amp, the type of wave in channel 2 was the derivative of the type of wave produced in channel 1. 
 
 # Conclusion
+In conclusion, this lab showed a variety of principles that apply to op amps. One of the major topics covered was understanding how gain is theoretically estimated and then calculated from an op amp circuit. This lab analyzed where gain is most likely to match theoretical calculations, and where the real life application may result in different values. Finally, we were able to compare a integrating and differentiating op amp to see how they performed the expected operation on the voltage of a circuit. Looking at the oscilloscope for these two circuits was a great visual representation of what is happening to voltage within the circuit at two different op amp arrangements. 
