@@ -72,7 +72,7 @@ Voltage Follower -
 Step 1: Collect Vout vs. Vin data by connecting the function generator to Vin and the oscilloscope to Vin and Vout.   
 Step 2: Estimate the gain for this circuit. Increase the frequency to find out and record what the frequency limit is for the 741 op amp. 
 
-Integrating Op Amp - 
+Integrating Op Amp -    
 Step 1: Connect the function generator to observe and sketch the input and output waveforms for 10 kHz, 2Vp-p, sine, square and triangle waves.
 
 # Test Results
@@ -102,14 +102,14 @@ Amplitude of signal is comparable to noise, at least 5mV.
 ![IMG_8661](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/ad8e8002-149f-43c5-89d0-797fb7124347)
 
 **Part 2 - Op Amps and frequency response**
-Voltage Follower -    
+Voltage Follower -     
 Measured Resistor = 63.1kohms    
 Image 2 - input and output voltage are the same   
 ![IMG_8665](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/3ac0cddf-cbfa-4ab5-b062-a8334769e103)
 Estimated gain = 1   
 Frequency Limit = 80.9kHz, circuit will not be  able to match.      
 
-Integrating Op Amp -    
+Integrating Op Amp -       
 Measured Values: 21.5 kohms, 218.5kohms, 1.36nF.    
 10 kHz:    
 ![IMG_8666](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/a6a46c6e-de2a-444c-a3d5-2edbf16e2a28)
@@ -118,6 +118,7 @@ Measured Values: 21.5 kohms, 218.5kohms, 1.36nF.
 ![IMG_8668](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/8292a218-fd26-431f-ada6-0adb6ef3ebf9)
 
 sine: 
+![IMG_8672](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/1ec55f7e-b670-4d0d-9da1-b726df8463b7)
 
 square and triangle waves: 
 ![IMG_8669](https://github.com/lilyschlaug/BAE305-SP24-Lab4/assets/156371115/02eb267c-d2d8-49ce-95ed-0c8bbb98a8a5)
